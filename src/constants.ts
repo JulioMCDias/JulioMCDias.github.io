@@ -1,0 +1,27 @@
+// URL pública do site, definida no roadmap (Opção A).
+export const SITE_URL = 'https://juliomcdias.github.io/' as const
+
+export const LOCALES = ['pt-BR', 'en'] as const
+
+export type Locale = (typeof LOCALES)[number]
+
+export const DEFAULT_LOCALE: Locale = 'pt-BR'
+
+// Segmento usado nas rotas e na URL de cada idioma.
+export const LOCALE_URL_SEGMENTS: Record<Locale, string> = {
+  'pt-BR': 'pt',
+  en: 'en',
+}
+
+export const URL_SEGMENTS_TO_LOCALE: Record<string, Locale> = {
+  pt: 'pt-BR',
+  en: 'en',
+}
+
+export const STORAGE_KEYS = {
+  locale: 'site-games.locale',
+} as const
+
+export const PLAY_STORE_URLS = {
+  ticTacToe3D: 'https://play.google.com/store/apps/details?id=com.julio.jogodavelha',
+} as const

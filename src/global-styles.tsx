@@ -1,4 +1,5 @@
 import { createGlobalStyle } from 'styled-components'
+import { COLORS, FONT_FAMILY } from './theme/tokens'
 
 export const GlobalStyle = createGlobalStyle`
   * {
@@ -8,6 +9,12 @@ export const GlobalStyle = createGlobalStyle`
   }
 
   body {
-    font-family: system-ui, sans-serif;
+    background: ${COLORS.background};
+    color: ${COLORS.text};
+    font-family: ${FONT_FAMILY};
+  }
+
+  a {
+    color: inherit;
   }
 `
