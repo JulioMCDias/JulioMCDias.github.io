@@ -17,5 +17,6 @@ Aprovada pelo dono em 25/12/2026 a Opção A do `ROADMAP.md`: publicar o site no
 
 - O `base` do Vite passa de `/site-games/` para `/`.
 - A URL do site do desenvolvedor na Play Console será `https://juliomcdias.github.io/`.
-- A Etapa 2 do roadmap precisa definir se o repositório atual será renomeado para `JulioMCDias.github.io` ou se o deploy publicará nele.
-- O deploy não será alterado nesta etapa sem nova confirmação operacional.
+- Em 25/12/2026 ficou decidido renomear o repositório atual `JulioMCDias/site-games` para `JulioMCDias/JulioMCDias.github.io`, mantendo o deploy pela branch `gh-pages`.
+- O `public/app-ads.txt` é versionado com a linha do Google AdMob e validado por teste; `public/.nojekyll` evita o processamento pelo Jekyll.
+- A execução da renomeação e do deploy depende de credencial com permissão de administração e push no repositório.
