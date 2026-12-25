@@ -1,0 +1,15 @@
+{
+  "site.name": "JLMCDeveloper",
+  "site.tagline": "Android games",
+  "language.label": "Language",
+  "language.pt": "Português (Brasil)",
+  "language.en": "English",
+  "language.short.pt": "PT",
+  "language.short.en": "EN",
+  "home.title": "Site under construction",
+  "home.subtitle": "Tic Tac Toe 3D and Lamps will be available here soon.",
+  "footer.copyright": "JLMCDeveloper",
+  "notFound.title": "Page not found",
+  "notFound.message": "The address you accessed does not exist.",
+  "notFound.backHome": "Back to home"
+}

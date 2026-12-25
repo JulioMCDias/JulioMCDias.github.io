@@ -1,0 +1,15 @@
+{
+  "site.name": "JLMCDeveloper",
+  "site.tagline": "Jogos para Android",
+  "language.label": "Idioma",
+  "language.pt": "Português (Brasil)",
+  "language.en": "English",
+  "language.short.pt": "PT",
+  "language.short.en": "EN",
+  "home.title": "Site em construção",
+  "home.subtitle": "Em breve, os jogos Tic Tac Toe 3D e Lamps estarão disponíveis aqui.",
+  "footer.copyright": "JLMCDeveloper",
+  "notFound.title": "Página não encontrada",
+  "notFound.message": "O endereço acessado não existe.",
+  "notFound.backHome": "Voltar para o início"
+}
