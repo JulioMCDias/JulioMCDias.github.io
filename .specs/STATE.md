@@ -1,0 +1,10 @@
+# Project state
+
+## Decisions
+
+| ID | Decision | Rationale | Status | Date |
+| --- | --- | --- | --- | --- |
+| AD-001 | Desenvolvimento segue o tlc-spec-lean | decisão registrada em `docs/adr/0005-desenvolvimento-pelo-tlc-spec-lean.md` | active | 2026-12-25 |
+| AD-002 | Site bilíngue pt-BR e en com i18n próprio | decisão registrada em `docs/adr/0003-i18n-proprio-bilingue.md` | active | 2026-12-25 |
+| AD-003 | Rotas prefixadas por idioma (`/pt` e `/en`) | decisão registrada em `docs/adr/0004-rotas-por-idioma-e-estrutura-do-front.md` | active | 2026-12-25 |
+| AD-004 | Testes ficam em `tests/` fora de `src/` | decisão registrada em `docs/adr/0006-testes-fora-de-src-e-check-unico.md` | active | 2026-12-25 |

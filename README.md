@@ -1,73 +1,80 @@
-# React + TypeScript + Vite
+# site-games
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site de divulgação dos games Android **Tic Tac Toe 3D** e **Lamps**, em português do Brasil e inglês. Inclui páginas dos jogos, política de privacidade, contato e o arquivo `app-ads.txt` do Google AdMob.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19 + TypeScript + Vite 7
+- styled-components 6
+- react-router-dom
+- Vitest + Testing Library
+- GitHub Pages
 
-## React Compiler
+## Como rodar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Requer Node 24 e Yarn 1.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+yarn install
+yarn dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+O site fica disponível em `http://localhost:5173/`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Comandos
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Comando | Descrição |
+|---|---|
+| `yarn dev` | Sobe o servidor de desenvolvimento |
+| `yarn build` | Gera o build de produção em `dist/` |
+| `yarn preview` | Pré-visualiza o build |
+| `yarn lint` | Roda o ESLint |
+| `yarn typecheck` | Confere os tipos TypeScript |
+| `yarn test` | Roda os testes |
+| `yarn check:repo` | Roda as regras automáticas do repositório |
+| `yarn run check` | Roda lint, tipos, testes e regras do repositório (`yarn check` é o comando interno do Yarn 1) |
+| `yarn deploy` | Publica `dist/` no GitHub Pages, somente com autorização |
+
+## Estrutura
+
 ```
+.
+├── public/                  # Arquivos servidos na raiz, incluindo 404.html e app-ads.txt
+├── src/
+│   ├── assets/icons/        # Ícones SVG com currentColor
+│   ├── components/
+│   │   ├── base/            # Componentes reutilizáveis
+│   │   └── sections/        # Blocos de página
+│   ├── i18n/                # Dicionários pt-BR e en, contexto e hook de tradução
+│   ├── layouts/             # Moldura das páginas
+│   ├── pages/               # Telas
+│   ├── theme/               # Tokens de cores, fontes e espaçamentos
+│   ├── constants.ts         # Constantes do site
+│   ├── global-styles.tsx    # Reset e estilos globais
+│   └── main.tsx             # Bootstrap da aplicação
+├── tests/                   # Testes espelhando src/
+├── tools/repo-checks/       # Regras automáticas do repositório e seus testes
+├── docs/adr/                # Decisões arquiteturais
+├── .specs/                  # Planos e estado das decisões de desenvolvimento
+├── ROADMAP.md               # Etapas e pendências do projeto
+└── AGENTS.md                # Regras para pessoas e agentes de IA
+```
+
+## Idiomas
+
+O site tem rotas prefixadas por idioma:
+
+- `/pt` e `/pt/...` para português do Brasil
+- `/en` e `/en/...` para inglês
+
+A raiz `/` redireciona para o idioma preferido salvo no navegador ou para o idioma detectado do navegador, com português como padrão.
+
+## Publicação
+
+O build usa `base: '/'` e será publicado em `https://juliomcdias.github.io/` no repositório de usuário `JulioMCDias.github.io`, para que o `app-ads.txt` fique na raiz do domínio. A configuração do repositório de publicação e o conteúdo do `app-ads.txt` dependem das pendências listadas no `ROADMAP.md`.
+
+## Documentação
+
+- `ROADMAP.md`: etapas, decisões abertas e pendências.
+- `AGENTS.md`: regras de código, testes, i18n e Git.
+- `docs/adr/`: decisões arquiteturais registradas.
