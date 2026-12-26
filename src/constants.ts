@@ -37,3 +37,11 @@ export const PLAY_STORE_URLS = {
   ticTacToe3D: 'https://play.google.com/store/apps/details?id=com.julio.jogodavelha',
   lamps: 'https://play.google.com/store/apps/details?id=com.jlmcdeveloper.lamps',
 } as const
+
+export const CONTACT_EMAIL = 'juliomarquesdeveloper@gmail.com' as const
+
+export const THIRD_PARTY_PRIVACY_URLS = {
+  googlePlayServices: 'https://policies.google.com/privacy',
+  admob: 'https://support.google.com/admob/answer/6128543',
+  firebaseAnalytics: 'https://firebase.google.com/support/privacy',
+} as const
