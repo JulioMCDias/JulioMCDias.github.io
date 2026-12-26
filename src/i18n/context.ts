@@ -28,6 +28,27 @@ export function isLocale(value: unknown): value is Locale {
   return typeof value === 'string' && (LOCALES as readonly string[]).includes(value)
 }
 
+function detectBrowserLocale(): Locale {
+  const languages =
+    window.navigator.languages && window.navigator.languages.length > 0
+      ? window.navigator.languages
+      : [window.navigator.language]
+
+  for (const language of languages) {
+    const normalized = language.toLowerCase()
+
+    if (normalized.startsWith('pt')) {
+      return 'pt-BR'
+    }
+
+    if (normalized.startsWith('en')) {
+      return 'en'
+    }
+  }
+
+  return DEFAULT_LOCALE
+}
+
 export function resolveInitialLocale(): Locale {
   if (typeof window === 'undefined') {
     return DEFAULT_LOCALE
@@ -42,9 +63,5 @@ export function resolveInitialLocale(): Locale {
     // Armazenamento indisponível: segue para a detecção do navegador.
   }
 
-  if (window.navigator.language.toLowerCase().startsWith('pt')) {
-    return 'pt-BR'
-  }
-
-  return DEFAULT_LOCALE
+  return detectBrowserLocale()
 }
