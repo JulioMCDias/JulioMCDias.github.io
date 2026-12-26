@@ -1,11 +1,7 @@
 import { useCallback, useEffect, useMemo, type ReactNode } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import {
-  DEFAULT_LOCALE,
-  LOCALE_URL_SEGMENTS,
-  STORAGE_KEYS,
-  type Locale,
-} from '../constants'
+import { DEFAULT_LOCALE, STORAGE_KEYS, type Locale } from '../constants'
+import { switchLocaleInPath } from '../utils/routes'
 import {
   DICTIONARIES,
   I18nContext,
@@ -36,10 +32,8 @@ export function I18nProvider({ locale, children }: I18nProviderProps) {
         return
       }
 
-      const segments = location.pathname.split('/')
-      segments[1] = LOCALE_URL_SEGMENTS[nextLocale]
-
-      navigate(`${segments.join('/')}${location.search}${location.hash}`)
+      const nextPath = switchLocaleInPath(location.pathname, nextLocale)
+      navigate(`${nextPath}${location.search}${location.hash}`)
     },
     [locale, location.hash, location.pathname, location.search, navigate],
   )

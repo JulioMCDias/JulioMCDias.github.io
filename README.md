@@ -67,6 +67,14 @@ O site tem rotas prefixadas por idioma:
 - `/pt` e `/pt/...` para português do Brasil
 - `/en` e `/en/...` para inglês
 
+Páginas disponíveis nos dois idiomas:
+
+- `/pt` e `/en`: início
+- `/pt/tic-tac-toe-3d` e `/en/tic-tac-toe-3d`: página do jogo Tic Tac Toe 3D
+- `/pt/lamps` e `/en/lamps`: página do jogo Lamps
+- `/pt/privacy-policy` e `/en/privacy-policy`: política de privacidade
+- `/pt/contact` e `/en/contact`: contato
+
 A raiz `/` redireciona para o idioma preferido salvo no navegador ou para o idioma detectado do navegador, com português como padrão.
 
 ## Publicação

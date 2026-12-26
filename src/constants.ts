@@ -22,6 +22,17 @@ export const STORAGE_KEYS = {
   locale: 'site-games.locale',
 } as const
 
+// Slugs das páginas, iguais nos dois idiomas para preservar a rota na troca de idioma.
+export const ROUTE_SLUGS = {
+  home: '',
+  ticTacToe3D: 'tic-tac-toe-3d',
+  lamps: 'lamps',
+  privacyPolicy: 'privacy-policy',
+  contact: 'contact',
+} as const
+
+export type RouteKey = keyof typeof ROUTE_SLUGS
+
 export const PLAY_STORE_URLS = {
   ticTacToe3D: 'https://play.google.com/store/apps/details?id=com.julio.jogodavelha',
 } as const

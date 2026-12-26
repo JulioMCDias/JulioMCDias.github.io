@@ -131,6 +131,8 @@ Custo estimado: zero. O GitHub Pages e o domínio `juliomcdias.github.io` não t
 - Tema (cores, tipografia, espaçamentos) e componentes base `Button`, `Card`, `Icon`, `LanguageSwitcher`.
 - Fallback do GitHub Pages para rotas diretas.
 
+Concluída em 26/12/2026.
+
 ### Etapa 4 · Home com vitrine dos dois games
 
 - Seção de apresentação do desenvolvedor.

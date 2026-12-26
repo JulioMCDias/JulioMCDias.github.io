@@ -35,3 +35,7 @@ export const LAYOUT = {
   maxWidth: '64rem',
   textMaxWidth: '40rem',
 } as const
+
+export const BREAKPOINTS = {
+  sm: '40rem',
+} as const
