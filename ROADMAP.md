@@ -201,9 +201,10 @@ Custo estimado: zero. O GitHub Pages e o domínio `juliomcdias.github.io` não t
 - [x] Domínio e URL final: Opção A, `https://juliomcdias.github.io/`, 25/12/2026.
 - [x] Idioma do site: português e inglês com i18n próprio no repositório, 25/12/2026.
 - [x] Operação do repositório: renomear o atual para `JulioMCDias.github.io`, decidido em 25/12/2026.
-- [ ] Renomear o repositório no GitHub e ajustar o remote local (depende de credencial com administração).
+- [x] Renomear o repositório para `JulioMCDias/JulioMCDias.github.io` e ajustar o remote local, 26/12/2026.
 - [x] Informar o Publisher ID do AdMob e a linha autorizada do `app-ads.txt`, 25/12/2026.
-- [ ] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages e no AdMob.
+- [x] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages, 26/12/2026.
+- [ ] Reenviar a verificação do `app-ads.txt` no AdMob e atualizar a URL do site na Play Console.
 - [ ] Informar o link/ID do app Lamps na Google Play.
 - [ ] Fornecer ícones, screenshots e textos finais dos dois jogos.
 - [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
