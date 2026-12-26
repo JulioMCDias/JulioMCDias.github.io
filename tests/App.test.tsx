@@ -15,7 +15,7 @@ describe('App', () => {
     render(<App />)
 
     expect(
-      screen.getByRole('heading', { name: 'Site em construção' }),
+      screen.getByRole('heading', { name: 'Jogos para Android' }),
     ).toBeInTheDocument()
   })
 
@@ -95,7 +95,7 @@ describe('App', () => {
     render(<App />)
 
     expect(
-      screen.getByRole('heading', { name: 'Site under construction' }),
+      screen.getByRole('heading', { name: 'Android games' }),
     ).toBeInTheDocument()
     expect(window.location.pathname).toBe('/en')
   })
@@ -112,7 +112,7 @@ describe('App', () => {
     await user.click(screen.getByRole('button', { name: 'Voltar para o início' }))
 
     expect(
-      await screen.findByRole('heading', { name: 'Site em construção' }),
+      await screen.findByRole('heading', { name: 'Jogos para Android' }),
     ).toBeInTheDocument()
     expect(window.location.pathname).toBe('/pt')
   })

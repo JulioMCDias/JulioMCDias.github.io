@@ -35,4 +35,5 @@ export type RouteKey = keyof typeof ROUTE_SLUGS
 
 export const PLAY_STORE_URLS = {
   ticTacToe3D: 'https://play.google.com/store/apps/details?id=com.julio.jogodavelha',
+  lamps: 'https://play.google.com/store/apps/details?id=com.jlmcdeveloper.lamps',
 } as const
