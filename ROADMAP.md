@@ -63,6 +63,12 @@ O nome de exibição do desenvolvedor é `JLMCDeveloper`. Os ícones oficiais do
 
 Quem decide: dono do projeto.
 
+### Decidido: Conteúdo das páginas dos jogos (26/12/2026)
+
+As páginas dos jogos usam os textos atuais do Google Sites adaptados para pt-BR e en e quatro capturas de tela oficiais da Play Store por jogo em cada idioma, otimizadas em WebP. Textos finais e capturas definitivas continuam sujeitos à revisão do dono.
+
+Quem decide: dono do projeto.
+
 ## 3. Arquitetura
 
 Árvore prevista do repositório:
@@ -147,6 +153,8 @@ Concluída em 26/12/2026.
 - Lamps: descrição, regras, campanha, screenshots e link da Play Store.
 - Todo o texto nos dicionários pt-BR e en, com imagens otimizadas e texto alternativo.
 
+Concluída em 26/12/2026.
+
 ### Etapa 6 · Política de privacidade
 
 - Atualizar o texto atual para citar os dois jogos e os serviços atualmente usados, nos dois idiomas.
@@ -193,7 +201,7 @@ Concluída em 26/12/2026.
 | Tradução divergente entre pt-BR e en | Texto faltando ou desatualizado em um idioma | Dicionários com as mesmas chaves tipadas e teste que compara as chaves dos dois idiomas |
 | Publisher ID incorreto no `app-ads.txt` | Vendedores não reconhecidos | Copiar o Publisher ID direto do painel do AdMob e revisar antes do deploy |
 | Atraso na atualização do cache do AdMob | Verificação demora dias | Publicar o arquivo o mais cedo possível e reenviar a verificação |
-| Assets e textos ainda no Google Sites | Retrabalho e imagens de baixa qualidade | Coletar ícones, screenshots e textos finais antes da Etapa 4 |
+| Textos e capturas ainda no Google Sites e na Play Store | Retrabalho e imagens de baixa qualidade | Usar ícones, capturas oficiais otimizadas e textos atuais adaptados, revisando o conteúdo final com o dono |
 | Link do Lamps na Play Store desconhecido | Botão de download quebrado | Confirmar o ID do app na Play Console antes da Etapa 5 |
 | Política de privacidade desatualizada | Exigência das lojas e risco legal | Revisar o texto com os dois apps e serviços atuais na Etapa 6 |
 | Rotas quebradas em recarregamento no GitHub Pages | Páginas 404 em links diretos | Configurar `404.html` com redirecionamento para o `index.html` |
@@ -211,7 +219,7 @@ Concluída em 26/12/2026.
 - [ ] Reenviar a verificação do `app-ads.txt` no AdMob e atualizar a URL do site na Play Console.
 - [x] Informar o link/ID do app Lamps na Google Play, 26/12/2026.
 - [x] Ícones oficiais dos dois jogos obtidos da ficha da Play Store, 26/12/2026.
-- [ ] Fornecer screenshots e textos finais dos dois jogos.
+- [ ] Revisar textos finais e capturas definitivas dos dois jogos (a Etapa 5 usa o conteúdo atual do Google Sites e capturas oficiais da Play Store).
 - [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
 - [x] Definir o nome de exibição do desenvolvedor: JLMCDeveloper, 26/12/2026.
 - [ ] Aprovar o texto atualizado da política de privacidade.

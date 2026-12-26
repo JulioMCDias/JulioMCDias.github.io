@@ -11,3 +11,4 @@ Cada decisão estrutural do projeto fica registrada aqui em um arquivo curto, co
 | [0005](0005-desenvolvimento-pelo-tlc-spec-lean.md) | Desenvolvimento pelo tlc-spec-lean | ativo |
 | [0006](0006-testes-fora-de-src-e-check-unico.md) | Testes fora de `src/` e comando único `check` | ativo |
 | [0007](0007-identidade-e-assets-dos-jogos.md) | Identidade JLMCDeveloper e ícones oficiais dos jogos | ativo |
+| [0008](0008-conteudo-das-paginas-dos-jogos.md) | Conteúdo bilíngue e capturas oficiais das páginas dos jogos | ativo |
