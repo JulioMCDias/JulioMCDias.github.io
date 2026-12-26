@@ -1,9 +1,9 @@
 import { useNavigate } from 'react-router-dom'
 import styled from 'styled-components'
 import { Button } from '../../components/base/Button'
-import { LOCALE_URL_SEGMENTS } from '../../constants'
 import { useTranslation } from '../../i18n'
 import { FONT_SIZES, SPACING } from '../../theme/tokens'
+import { buildLocalizedPath } from '../../utils/routes'
 
 const Section = styled.section`
   display: flex;
@@ -28,7 +28,10 @@ export function NotFoundPage() {
       <Title>{t('notFound.title')}</Title>
       <Message>{t('notFound.message')}</Message>
       <div>
-        <Button type="button" onClick={() => navigate(`/${LOCALE_URL_SEGMENTS[locale]}`)}>
+        <Button
+          type="button"
+          onClick={() => navigate(buildLocalizedPath(locale, 'home'))}
+        >
           {t('notFound.backHome')}
         </Button>
       </div>
