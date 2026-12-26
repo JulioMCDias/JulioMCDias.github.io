@@ -52,7 +52,7 @@ describe('LampsPage', () => {
     )
     expect(images[3]).toHaveAttribute(
       'alt',
-      'Tela de seleção de níveis do Lamps com os primeiros níveis bloqueados',
+      'Tela de seleção de níveis do Lamps com o nível 1 liberado e os demais bloqueados',
     )
     expect(images[0]).toHaveAttribute('loading', 'lazy')
 
@@ -94,7 +94,7 @@ describe('LampsPage', () => {
     expect(images).toHaveLength(4)
     expect(images[0]).toHaveAttribute(
       'alt',
-      'Lamps screen with a simple circuit containing one switch and one lamp',
+      'Lamps screen with a simple circuit containing two switches and two lamps',
     )
 
     const playStoreLink = screen.getByRole('link', {
