@@ -72,7 +72,7 @@ export function GameShowcase() {
             iconSrc={game.iconSrc}
             iconAlt={t(game.iconAltKey)}
             playStoreUrl={game.playStoreUrl}
-            playStoreText={t('home.games.playStore')}
+            playStoreText={t('games.playStore')}
             playStoreAriaLabel={t(game.playStoreLabelKey)}
           />
         ))}
