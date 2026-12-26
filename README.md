@@ -71,7 +71,7 @@ A raiz `/` redireciona para o idioma preferido salvo no navegador ou para o idio
 
 ## Publicação
 
-O build usa `base: '/'` e será publicado em `https://juliomcdias.github.io/` no repositório de usuário `JulioMCDias.github.io`, para que o `app-ads.txt` fique na raiz do domínio. A configuração do repositório de publicação e o conteúdo do `app-ads.txt` dependem das pendências listadas no `ROADMAP.md`.
+O build usa `base: '/'` e será publicado em `https://juliomcdias.github.io/` no repositório de usuário `JulioMCDias.github.io`, para que o `app-ads.txt` fique na raiz do domínio. O arquivo fica em `public/app-ads.txt` e o `public/.nojekyll` evita o processamento do GitHub Pages pelo Jekyll. A renomeação do repositório atual para `JulioMCDias.github.io` depende de credencial com permissão de administração no GitHub.
 
 ## Documentação
 

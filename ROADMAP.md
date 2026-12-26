@@ -33,7 +33,7 @@ O objetivo é ter um site estático, próprio, rápido e fácil de atualizar, em
 
 O AdMob exige o `app-ads.txt` na **raiz do domínio** informado como site do desenvolvedor na Play Console. Ficou decidido publicar o site no repositório de usuário `JulioMCDias.github.io`, servido em `https://juliomcdias.github.io/`, com `app-ads.txt` na raiz do domínio. O `base` do Vite muda de `/site-games/` para `/` e a URL do site do desenvolvedor na Play Console passa a ser `https://juliomcdias.github.io/`.
 
-Pendência operacional da Etapa 2: definir se o repositório atual será renomeado para `JulioMCDias.github.io` ou se o deploy será configurado para publicar no repositório de usuário. Registrar a decisão em ADR na Etapa 1.
+Operação decidida em 25/12/2026: renomear o repositório atual `JulioMCDias/site-games` para `JulioMCDias/JulioMCDias.github.io` e manter o deploy pela branch `gh-pages`. A execução no GitHub depende de credencial com permissão de administração no repositório.
 
 ### Conteúdo do `app-ads.txt`
 
@@ -119,8 +119,8 @@ Custo estimado: zero. O GitHub Pages e o domínio `juliomcdias.github.io` não t
 
 ### Etapa 2 · Domínio e `app-ads.txt`
 
-- Definir a operação do repositório de usuário: renomear o repositório atual para `JulioMCDias.github.io` ou configurar o deploy para publicar nele.
-- Criar `public/app-ads.txt` com o Publisher ID do AdMob e vendedores autorizados.
+- Renomear o repositório atual para `JulioMCDias.github.io` no GitHub e ajustar o remote local.
+- Manter `public/app-ads.txt` com o Publisher ID do AdMob e vendedores autorizados, coberto por teste, e publicar com `public/.nojekyll`.
 - Validar o acesso à URL `https://juliomcdias.github.io/app-ads.txt` e a verificação no AdMob.
 
 ### Etapa 3 · Layout base, navegação e rotas
@@ -200,8 +200,10 @@ Custo estimado: zero. O GitHub Pages e o domínio `juliomcdias.github.io` não t
 - [x] Aprovar este roadmap, 25/12/2026.
 - [x] Domínio e URL final: Opção A, `https://juliomcdias.github.io/`, 25/12/2026.
 - [x] Idioma do site: português e inglês com i18n próprio no repositório, 25/12/2026.
-- [ ] Definir a operação do repositório de usuário `JulioMCDias.github.io` (renomear o atual ou publicar nele).
-- [ ] Informar o Publisher ID do AdMob e as linhas de vendedores autorizados do `app-ads.txt`.
+- [x] Operação do repositório: renomear o atual para `JulioMCDias.github.io`, decidido em 25/12/2026.
+- [ ] Renomear o repositório no GitHub e ajustar o remote local (depende de credencial com administração).
+- [x] Informar o Publisher ID do AdMob e a linha autorizada do `app-ads.txt`, 25/12/2026.
+- [ ] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages e no AdMob.
 - [ ] Informar o link/ID do app Lamps na Google Play.
 - [ ] Fornecer ícones, screenshots e textos finais dos dois jogos.
 - [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
