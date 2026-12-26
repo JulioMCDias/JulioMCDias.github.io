@@ -41,7 +41,9 @@ O site fica disponível em `http://localhost:5173/`.
 .
 ├── public/                  # Arquivos servidos na raiz, incluindo 404.html e app-ads.txt
 ├── src/
-│   ├── assets/icons/        # Ícones SVG com currentColor
+│   ├── assets/
+│   │   ├── games/           # Ícones oficiais dos jogos em WebP
+│   │   └── icons/           # Ícones SVG com currentColor
 │   ├── components/
 │   │   ├── base/            # Componentes reutilizáveis
 │   │   └── sections/        # Blocos de página

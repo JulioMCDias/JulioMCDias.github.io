@@ -10,3 +10,4 @@
 | AD-004 | Testes ficam em `tests/` fora de `src/` | decisão registrada em `docs/adr/0006-testes-fora-de-src-e-check-unico.md` | active | 2026-12-25 |
 | AD-005 | Publicação em `JulioMCDias.github.io` com `app-ads.txt` em `public/` | decisão registrada em `docs/adr/0002-publicacao-github-pages-app-ads.md` | active | 2026-12-25 |
 | AD-006 | Slugs das páginas iguais nos dois idiomas, com caminhos localizados centralizados em `src/utils/routes.ts` | preserva a rota na troca de idioma e evita repetir regras de URL nas páginas | active | 2026-12-26 |
+| AD-007 | Ícones oficiais dos jogos ficam em `src/assets/games` em WebP e são importados pelo Vite, com texto alternativo no i18n | reuso nas páginas dos jogos e carregamento otimizado | active | 2026-12-26 |

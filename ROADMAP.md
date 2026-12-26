@@ -139,6 +139,8 @@ Concluída em 26/12/2026.
 - Cards dos dois jogos com ícone, resumo e botão "Ver na Play Store", nos dois idiomas.
 - Rodapé com links institucionais e política de privacidade.
 
+Concluída em 26/12/2026.
+
 ### Etapa 5 · Páginas dos games
 
 - Tic Tac Toe 3D: descrição, características, nível de dificuldade, tabuleiros, multiplayer, screenshots e link da Play Store.
@@ -207,8 +209,9 @@ Concluída em 26/12/2026.
 - [x] Informar o Publisher ID do AdMob e a linha autorizada do `app-ads.txt`, 25/12/2026.
 - [x] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages, 26/12/2026.
 - [ ] Reenviar a verificação do `app-ads.txt` no AdMob e atualizar a URL do site na Play Console.
-- [ ] Informar o link/ID do app Lamps na Google Play.
-- [ ] Fornecer ícones, screenshots e textos finais dos dois jogos.
+- [x] Informar o link/ID do app Lamps na Google Play, 26/12/2026.
+- [x] Ícones oficiais dos dois jogos obtidos da ficha da Play Store, 26/12/2026.
+- [ ] Fornecer screenshots e textos finais dos dois jogos.
 - [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
 - [ ] Definir o nome de exibição do desenvolvedor (JLMCDeveloper ou Julio Marques).
 - [ ] Aprovar o texto atualizado da política de privacidade.
