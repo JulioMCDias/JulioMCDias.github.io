@@ -13,3 +13,4 @@
 | AD-007 | Ícones oficiais dos jogos ficam em `src/assets/games` em WebP e são importados pelo Vite, com texto alternativo no i18n | reuso nas páginas dos jogos e carregamento otimizado | active | 2026-12-26 |
 | AD-008 | Nome de exibição do desenvolvedor é `JLMCDeveloper`; ícones oficiais vêm da ficha da Play Store e ficam em `src/assets/games` | decisão registrada em `docs/adr/0007-identidade-e-assets-dos-jogos.md` | active | 2026-12-26 |
 | AD-009 | Páginas dos jogos usam textos atuais do Google Sites adaptados e 4 capturas oficiais da Play Store por jogo e idioma em `src/assets/games/screenshots` | decisão registrada em `docs/adr/0008-conteudo-das-paginas-dos-jogos.md` | active | 2026-12-26 |
+| AD-010 | Política de privacidade única cobre os dois apps, Google Play Services, AdMob, Firebase Analytics, consentimento e LGPD, com contato em `CONTACT_EMAIL` | decisão registrada em `docs/adr/0009-politica-de-privacidade-dos-dois-apps.md` | active | 2026-12-26 |
