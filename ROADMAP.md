@@ -1,6 +1,6 @@
 # Roadmap de estruturação · site-games
 
-Atualizado em 25/12/2026.
+Atualizado em 26/12/2026.
 
 O `site-games` é o site de divulgação dos dois games Android do desenvolvedor JLMCDeveloper: **Tic Tac Toe 3D** e **Lamps**. Além de apresentar os jogos e levar o visitante à Google Play, o site precisa publicar o `app-ads.txt` do Google AdMob, exigido para monetização dos apps.
 
@@ -57,9 +57,9 @@ O site atual usa um Google Forms. Recomendação: trocar por um link direto de e
 
 Quem decide: dono do projeto.
 
-### Identidade e assets
+### Decidido: Identidade e assets (26/12/2026)
 
-Decidir nome de exibição do desenvolvedor (`JLMCDeveloper` ou `Julio Marques`), e fornecer ícones, screenshots e textos finais dos dois jogos, além do link da Play Store do Lamps (o link do Tic Tac Toe 3D já é conhecido).
+O nome de exibição do desenvolvedor é `JLMCDeveloper`. Os ícones oficiais dos dois jogos foram obtidos das fichas da Play Store e o link do Lamps é `https://play.google.com/store/apps/details?id=com.jlmcdeveloper.lamps`. Screenshots e textos finais dos dois jogos ainda dependem do dono.
 
 Quem decide: dono do projeto.
 
@@ -139,6 +139,8 @@ Concluída em 26/12/2026.
 - Cards dos dois jogos com ícone, resumo e botão "Ver na Play Store", nos dois idiomas.
 - Rodapé com links institucionais e política de privacidade.
 
+Concluída em 26/12/2026.
+
 ### Etapa 5 · Páginas dos games
 
 - Tic Tac Toe 3D: descrição, características, nível de dificuldade, tabuleiros, multiplayer, screenshots e link da Play Store.
@@ -207,9 +209,10 @@ Concluída em 26/12/2026.
 - [x] Informar o Publisher ID do AdMob e a linha autorizada do `app-ads.txt`, 25/12/2026.
 - [x] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages, 26/12/2026.
 - [ ] Reenviar a verificação do `app-ads.txt` no AdMob e atualizar a URL do site na Play Console.
-- [ ] Informar o link/ID do app Lamps na Google Play.
-- [ ] Fornecer ícones, screenshots e textos finais dos dois jogos.
+- [x] Informar o link/ID do app Lamps na Google Play, 26/12/2026.
+- [x] Ícones oficiais dos dois jogos obtidos da ficha da Play Store, 26/12/2026.
+- [ ] Fornecer screenshots e textos finais dos dois jogos.
 - [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
-- [ ] Definir o nome de exibição do desenvolvedor (JLMCDeveloper ou Julio Marques).
+- [x] Definir o nome de exibição do desenvolvedor: JLMCDeveloper, 26/12/2026.
 - [ ] Aprovar o texto atualizado da política de privacidade.
 - [ ] Confirmar se o site antigo do Google Sites deve ser desativado após a migração.

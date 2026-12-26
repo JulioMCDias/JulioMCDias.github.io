@@ -82,7 +82,7 @@ O pull request sai pela skill `create-pr`, com review por subagente e descriçã
 - Idioma padrão do site equilibrado entre português e inglês, com seletor no cabeçalho.
 - Tom direto e descritivo, focado em apresentar os jogos e levar o visitante à Google Play.
 - Identidade visual inicial: tema escuro, fundo `#0f172a`, superfícies em `#1e293b`, texto claro e destaque em azul-claro, definidos em `src/theme/tokens.ts`.
-- Nome de exibição do desenvolvedor e assets oficiais ainda dependem de confirmação do dono; não inventar logos ou textos comerciais.
+- Nome de exibição do desenvolvedor: `JLMCDeveloper`. Ícones oficiais dos jogos ficam em `src/assets/games/`. Screenshots e textos finais ainda dependem de confirmação do dono; não inventar logos ou textos comerciais.
 
 ## Antes de entregar uma alteração
 
