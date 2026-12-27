@@ -69,6 +69,12 @@ As páginas dos jogos usam os textos atuais do Google Sites adaptados para pt-BR
 
 Quem decide: dono do projeto.
 
+### Decidido: Política de privacidade (26/12/2026)
+
+A política de privacidade cobre os dois jogos, Tic Tac Toe 3D e Lamps, e os serviços Google Play Services, AdMob e Firebase Analytics, com menção a consentimento para anúncios e analytics e aos direitos da LGPD (Lei nº 13.709/2018). O e-mail de contato é `juliomarquesdeveloper@gmail.com` e a data de atualização inicial é 26/12/2026. O texto entra em revisão final do dono antes de cada mudança de serviços ou obrigação legal.
+
+Quem decide: dono do projeto.
+
 ## 3. Arquitetura
 
 Árvore prevista do repositório:
@@ -161,6 +167,8 @@ Concluída em 26/12/2026.
 - Data de última atualização e e-mail de contato.
 - Revisar necessidade de menção a consentimento (AdMob/GA) e à LGPD.
 
+Concluída em 26/12/2026.
+
 ### Etapa 7 · Contato
 
 - Página de contato com e-mail e/ou formulário escolhido, nos dois idiomas.
@@ -203,7 +211,7 @@ Concluída em 26/12/2026.
 | Atraso na atualização do cache do AdMob | Verificação demora dias | Publicar o arquivo o mais cedo possível e reenviar a verificação |
 | Textos e capturas ainda no Google Sites e na Play Store | Retrabalho e imagens de baixa qualidade | Usar ícones, capturas oficiais otimizadas e textos atuais adaptados, revisando o conteúdo final com o dono |
 | Link do Lamps na Play Store desconhecido | Botão de download quebrado | Confirmar o ID do app na Play Console antes da Etapa 5 |
-| Política de privacidade desatualizada | Exigência das lojas e risco legal | Revisar o texto com os dois apps e serviços atuais na Etapa 6 |
+| Política de privacidade desatualizada | Exigência das lojas e risco legal | Política atualizada na Etapa 6 cobre os dois apps, AdMob, Firebase Analytics, consentimento e LGPD; revisar a cada mudança de serviços ou obrigação legal |
 | Rotas quebradas em recarregamento no GitHub Pages | Páginas 404 em links diretos | Configurar `404.html` com redirecionamento para o `index.html` |
 | Dependência de serviços externos (Google Sites/Forms) | Falta de controle e privacidade | Migrar todo o conteúdo para o repositório e usar contato simples |
 
@@ -220,7 +228,7 @@ Concluída em 26/12/2026.
 - [x] Informar o link/ID do app Lamps na Google Play, 26/12/2026.
 - [x] Ícones oficiais dos dois jogos obtidos da ficha da Play Store, 26/12/2026.
 - [ ] Revisar textos finais e capturas definitivas dos dois jogos (a Etapa 5 usa o conteúdo atual do Google Sites e capturas oficiais da Play Store).
-- [ ] Definir a forma de contato (e-mail, formulário ou Google Forms atual).
+- [x] Definir a forma de contato: e-mail juliomarquesdeveloper@gmail.com, 26/12/2026.
 - [x] Definir o nome de exibição do desenvolvedor: JLMCDeveloper, 26/12/2026.
-- [ ] Aprovar o texto atualizado da política de privacidade.
+- [x] Aprovar o texto atualizado da política de privacidade com os dois jogos, consentimento e LGPD, 26/12/2026.
 - [ ] Confirmar se o site antigo do Google Sites deve ser desativado após a migração.
