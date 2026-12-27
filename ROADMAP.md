@@ -1,6 +1,6 @@
 # Roadmap de estruturação · site-games
 
-Atualizado em 26/12/2026.
+Atualizado em 27/12/2026.
 
 O `site-games` é o site de divulgação dos dois games Android do desenvolvedor JLMCDeveloper: **Tic Tac Toe 3D** e **Lamps**. Além de apresentar os jogos e levar o visitante à Google Play, o site precisa publicar o `app-ads.txt` do Google AdMob, exigido para monetização dos apps.
 
@@ -51,11 +51,9 @@ Recomendação: usar `react-router-dom` com rotas prefixadas por idioma (`/en`, 
 
 Quem decide: dono do projeto.
 
-### Forma de contato
+### Decidido: Forma de contato (26/12/2026)
 
-O site atual usa um Google Forms. Recomendação: trocar por um link direto de e-mail (`mailto:juliomarquesdeveloper@gmail.com`) ou um formulário sem backend (Formspree/EmailJS), para não depender de serviço externo. Decidir qual.
-
-Quem decide: dono do projeto.
+O contato do site será por e-mail direto, usando `mailto:juliomarquesdeveloper@gmail.com`, sem formulário nem serviço externo. A página de contato e a política de privacidade usam o mesmo endereço, centralizado em `CONTACT_EMAIL`, o que elimina a necessidade de proteção contra spam em formulário.
 
 ### Decidido: Identidade e assets (26/12/2026)
 
@@ -174,6 +172,8 @@ Concluída em 26/12/2026.
 - Página de contato com e-mail e/ou formulário escolhido, nos dois idiomas.
 - Proteção básica contra spam se usar formulário.
 
+Concluída em 27/12/2026.
+
 ### Etapa 8 · SEO, acessibilidade e performance
 
 - `title`, meta description, Open Graph e favicon por página e por idioma.
@@ -213,7 +213,7 @@ Concluída em 26/12/2026.
 | Link do Lamps na Play Store desconhecido | Botão de download quebrado | Confirmar o ID do app na Play Console antes da Etapa 5 |
 | Política de privacidade desatualizada | Exigência das lojas e risco legal | Política atualizada na Etapa 6 cobre os dois apps, AdMob, Firebase Analytics, consentimento e LGPD; revisar a cada mudança de serviços ou obrigação legal |
 | Rotas quebradas em recarregamento no GitHub Pages | Páginas 404 em links diretos | Configurar `404.html` com redirecionamento para o `index.html` |
-| Dependência de serviços externos (Google Sites/Forms) | Falta de controle e privacidade | Migrar todo o conteúdo para o repositório e usar contato simples |
+| Dependência de serviços externos (Google Sites/Forms) | Falta de controle e privacidade | Conteúdo migrado para o repositório e contato por e-mail direto, sem formulário externo |
 
 ## 7. Pendências com o cliente
 
