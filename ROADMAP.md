@@ -73,6 +73,12 @@ A política de privacidade cobre os dois jogos, Tic Tac Toe 3D e Lamps, e os ser
 
 Quem decide: dono do projeto.
 
+### Decidido: Etapa 8 pulada (27/12/2026)
+
+O dono decidiu pular a Etapa 8 (SEO, acessibilidade e performance) e seguir para a Etapa 9. O site publicado não recebe, nesta entrega, `title` e metadados por página, favicon, `lang` dinâmico, `hreflang`, `robots.txt`, `sitemap.xml` nem revisão de notas do Lighthouse. Os itens ficam registrados como melhoria futura.
+
+Quem decide: dono do projeto.
+
 ## 3. Arquitetura
 
 Árvore prevista do repositório:
@@ -181,11 +187,15 @@ Concluída em 27/12/2026.
 - Contraste, foco de teclado, semântica e textos alternativos.
 - Otimização de imagens e verificação de notas do Lighthouse.
 
+Pulada em 27/12/2026 por decisão do dono, sem bloquear a Etapa 9. Os itens ficam registrados como melhoria futura.
+
 ### Etapa 9 · Deploy final e configuração nas lojas
 
 - Deploy para `https://juliomcdias.github.io/` e testes no ambiente público, incluindo os dois idiomas.
 - Conferir `https://juliomcdias.github.io/app-ads.txt` e remover o site antigo do Google Sites quando aprovado.
 - Atualizar a URL do site do desenvolvedor na Play Console e aguardar a verificação do AdMob.
+
+Parte do site concluída em 27/12/2026: as rotas `/pt` e `/en` da home, dos dois jogos, da política de privacidade e do contato respondem com o conteúdo certo, a rota inexistente mostra a página 404 e `https://juliomcdias.github.io/app-ads.txt` permanece válido. Permanecem com o dono: reenviar a verificação do `app-ads.txt` no AdMob, atualizar a URL do site do desenvolvedor na Play Console e decidir sobre a desativação do Google Sites.
 
 ### Etapa 10 · Manutenção e evolução
 
@@ -224,6 +234,7 @@ Concluída em 27/12/2026.
 - [x] Renomear o repositório para `JulioMCDias/JulioMCDias.github.io` e ajustar o remote local, 26/12/2026.
 - [x] Informar o Publisher ID do AdMob e a linha autorizada do `app-ads.txt`, 25/12/2026.
 - [x] Publicar e validar `https://juliomcdias.github.io/app-ads.txt` no GitHub Pages, 26/12/2026.
+- [x] Pular a Etapa 8 (SEO, acessibilidade e performance) por decisão do dono, 27/12/2026.
 - [ ] Reenviar a verificação do `app-ads.txt` no AdMob e atualizar a URL do site na Play Console.
 - [x] Informar o link/ID do app Lamps na Google Play, 26/12/2026.
 - [x] Ícones oficiais dos dois jogos obtidos da ficha da Play Store, 26/12/2026.
