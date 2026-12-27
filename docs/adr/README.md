@@ -14,3 +14,4 @@ Cada decisão estrutural do projeto fica registrada aqui em um arquivo curto, co
 | [0008](0008-conteudo-das-paginas-dos-jogos.md) | Conteúdo bilíngue e capturas oficiais das páginas dos jogos | ativo |
 | [0009](0009-politica-de-privacidade-dos-dois-apps.md) | Política de privacidade única para os dois apps, com consentimento e LGPD | ativo |
 | [0010](0010-contato-por-email-direto.md) | Contato por e-mail direto, sem formulário externo | ativo |
+| [0011](0011-etapa-8-pulada.md) | Etapa 8 de SEO, acessibilidade e performance pulada por decisão do dono | ativo |
