@@ -1,6 +1,6 @@
 # Roadmap de estruturação · site-games
 
-Atualizado em 27/12/2026.
+Atualizado em 31/12/2026.
 
 O `site-games` é o site de divulgação dos dois games Android do desenvolvedor JLMCDeveloper: **Tic Tac Toe 3D** e **Lamps**. Além de apresentar os jogos e levar o visitante à Google Play, o site precisa publicar o `app-ads.txt` do Google AdMob, exigido para monetização dos apps.
 
@@ -76,6 +76,12 @@ Quem decide: dono do projeto.
 ### Decidido: Etapa 8 pulada (27/12/2026)
 
 O dono decidiu pular a Etapa 8 (SEO, acessibilidade e performance) e seguir para a Etapa 9. O site publicado não recebe, nesta entrega, `title` e metadados por página, favicon, `lang` dinâmico, `hreflang`, `robots.txt`, `sitemap.xml` nem revisão de notas do Lighthouse. Os itens ficam registrados como melhoria futura.
+
+Quem decide: dono do projeto.
+
+### Decidido: Pré-renderização das rotas públicas (31/12/2026)
+
+A Play Console recusou a URL `https://juliomcdias.github.io/en/privacy-policy` porque o GitHub Pages respondia HTTP 404 para rotas diretas, usando apenas o redirecionamento JavaScript do `404.html`. O build passou a gerar HTML estático com conteúdo e estilos para todas as rotas públicas em pastas com `index.html` e a hidratar a aplicação no navegador. O `404.html` continua apenas para rotas inexistentes. Assim, `/en/privacy-policy` redireciona para `/en/privacy-policy/` e responde 200 com a política completa.
 
 Quem decide: dono do projeto.
 
@@ -195,7 +201,7 @@ Pulada em 27/12/2026 por decisão do dono, sem bloquear a Etapa 9. Os itens fica
 - Conferir `https://juliomcdias.github.io/app-ads.txt` e remover o site antigo do Google Sites quando aprovado.
 - Atualizar a URL do site do desenvolvedor na Play Console e aguardar a verificação do AdMob.
 
-Parte do site concluída em 27/12/2026: as rotas `/pt` e `/en` da home, dos dois jogos, da política de privacidade e do contato respondem com o conteúdo certo, a rota inexistente mostra a página 404 e `https://juliomcdias.github.io/app-ads.txt` permanece válido. Permanecem com o dono: reenviar a verificação do `app-ads.txt` no AdMob, atualizar a URL do site do desenvolvedor na Play Console e decidir sobre a desativação do Google Sites.
+Parte do site concluída em 27/12/2026: as rotas `/pt` e `/en` da home, dos dois jogos, da política de privacidade e do contato respondem com o conteúdo certo, a rota inexistente mostra a página 404 e `https://juliomcdias.github.io/app-ads.txt` permanece válido. Em 31/12/2026 as rotas públicas passaram a ser pré-renderizadas no build para responder com HTML estático e status 200 no GitHub Pages, corrigindo a validação da política de privacidade na Play Console. Permanecem com o dono: reenviar a verificação do `app-ads.txt` no AdMob e confirmar a validação da política de privacidade na Play Console.
 
 ### Etapa 10 · Manutenção e evolução
 
@@ -222,7 +228,7 @@ Parte do site concluída em 27/12/2026: as rotas `/pt` e `/en` da home, dos dois
 | Textos e capturas ainda no Google Sites e na Play Store | Retrabalho e imagens de baixa qualidade | Usar ícones, capturas oficiais otimizadas e textos atuais adaptados, revisando o conteúdo final com o dono |
 | Link do Lamps na Play Store desconhecido | Botão de download quebrado | Confirmar o ID do app na Play Console antes da Etapa 5 |
 | Política de privacidade desatualizada | Exigência das lojas e risco legal | Política atualizada na Etapa 6 cobre os dois apps, AdMob, Firebase Analytics, consentimento e LGPD; revisar a cada mudança de serviços ou obrigação legal |
-| Rotas quebradas em recarregamento no GitHub Pages | Páginas 404 em links diretos | Configurar `404.html` com redirecionamento para o `index.html` |
+| Rotas quebradas em recarregamento no GitHub Pages | Páginas 404 em links diretos ou na validação da política de privacidade pela Play Console | Rotas públicas pré-renderizadas no build com `index.html` por rota, hidratação no navegador e `404.html` apenas para rotas inexistentes |
 | Dependência de serviços externos (Google Sites/Forms) | Falta de controle e privacidade | Conteúdo migrado para o repositório e contato por e-mail direto, sem formulário externo |
 
 ## 7. Pendências com o cliente

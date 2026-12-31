@@ -26,7 +26,7 @@ O site fica disponível em `http://localhost:5173/`.
 | Comando | Descrição |
 |---|---|
 | `yarn dev` | Sobe o servidor de desenvolvimento |
-| `yarn build` | Gera o build de produção em `dist/` |
+| `yarn build` | Gera o build de produção em `dist/` com as rotas públicas pré-renderizadas |
 | `yarn preview` | Pré-visualiza o build |
 | `yarn lint` | Roda o ESLint |
 | `yarn typecheck` | Confere os tipos TypeScript |

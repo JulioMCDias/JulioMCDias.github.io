@@ -16,3 +16,4 @@
 | AD-010 | Política de privacidade única cobre os dois apps, Google Play Services, AdMob, Firebase Analytics, consentimento e LGPD, com contato em `CONTACT_EMAIL` | decisão registrada em `docs/adr/0009-politica-de-privacidade-dos-dois-apps.md` | active | 2026-12-26 |
 | AD-011 | Página de contato usa link `mailto:` direto para `CONTACT_EMAIL`, sem formulário nem serviço externo | decisão registrada em `docs/adr/0010-contato-por-email-direto.md` | active | 2026-12-27 |
 | AD-012 | Etapa 8 (SEO, acessibilidade e performance) pulada por decisão do dono; itens ficam como melhoria futura | decisão registrada em `docs/adr/0011-etapa-8-pulada.md` | active | 2026-12-27 |
+| AD-013 | Rotas públicas em pt-BR e en são pré-renderizadas no build com `StaticRouter` e hidratadas no cliente para evitar 404 do GitHub Pages em acessos diretos | decisão registrada em `docs/adr/0012-pre-renderizacao-das-rotas-publicas.md` | active | 2026-12-31 |
