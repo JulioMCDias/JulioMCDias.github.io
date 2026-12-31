@@ -8,20 +8,26 @@ import { NotFoundPage } from './pages/NotFound'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicy'
 import { TicTacToe3DPage } from './pages/TicTacToe3D'
 
+export function AppRoutes() {
+  return (
+    <Routes>
+      <Route path="/" element={<RootRedirect />} />
+      <Route path="/:locale" element={<LocaleGate />}>
+        <Route index element={<HomePage />} />
+        <Route path={ROUTE_SLUGS.ticTacToe3D} element={<TicTacToe3DPage />} />
+        <Route path={ROUTE_SLUGS.lamps} element={<LampsPage />} />
+        <Route path={ROUTE_SLUGS.privacyPolicy} element={<PrivacyPolicyPage />} />
+        <Route path={ROUTE_SLUGS.contact} element={<ContactPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
+  )
+}
+
 export function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<RootRedirect />} />
-        <Route path="/:locale" element={<LocaleGate />}>
-          <Route index element={<HomePage />} />
-          <Route path={ROUTE_SLUGS.ticTacToe3D} element={<TicTacToe3DPage />} />
-          <Route path={ROUTE_SLUGS.lamps} element={<LampsPage />} />
-          <Route path={ROUTE_SLUGS.privacyPolicy} element={<PrivacyPolicyPage />} />
-          <Route path={ROUTE_SLUGS.contact} element={<ContactPage />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Route>
-      </Routes>
+      <AppRoutes />
     </BrowserRouter>
   )
 }
